@@ -29,6 +29,8 @@ R for web yoyo
 T for single button dual swing.
 Y for quick respawn in case of difficulties.
 
+
+Download Here
 [game with mj hair.zip](https://github.com/user-attachments/files/36384110/game.with.mj.hair.zip)
-[XeSM3 V0.1.6 Release 48 2 2026-12-06T03-16Z Lstj7eJ6D.zip](https://github.com/user-attachments/files/36384106/XeSM3.V0.1.6.Release.48.2.2026-12-06T03-16Z.Lstj7eJ6D.zip)
+
 [game without mj dependence.zip](https://github.com/user-attachments/files/36384102/game.without.mj.dependence.zip)
