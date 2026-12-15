@@ -1,4 +1,4 @@
-[game with mj hair.zip](https://github.com/user-attachments/files/36384089/game.with.mj.hair.zip)# Spider-Man-3-New-Powers
+Spider-Man-3-New-Powers
 Gameplay powers, seasons, moon phases and environmental enhancements for Spider-Man 3 PC (2007).
 10 seasons, 8 moon phases.
 Healing ability and 10x reflexes.
